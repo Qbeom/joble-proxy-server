@@ -1,0 +1,32 @@
+{
+  "name": "proxy-server",
+  "version": "1.0.0",
+  "description": "HTTP Proxy Server with IP rotation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/index.js",
+    "dev": "npx nodemon --exec npx ts-node src/index.ts",
+    "init-db": "npx ts-node src/scripts/initDatabase.ts"
+  },
+  "keywords": ["proxy", "http-proxy"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy": "^1.18.1",
+    "better-sqlite3": "^9.2.2",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.5",
+    "@types/express": "^4.17.21",
+    "@types/uuid": "^9.0.7",
+    "@types/http-proxy": "^1.17.14",
+    "@types/better-sqlite3": "^7.6.8",
+    "ts-node": "^10.9.2",
+    "nodemon": "^3.0.2"
+  }
+}
